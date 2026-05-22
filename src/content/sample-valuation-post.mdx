@@ -1,0 +1,50 @@
+---
+title: "Intrinsic Value & the Art of DCF Modeling"
+description: "A deep dive into Discounted Cash Flow analysis — the cornerstone of fundamental equity valuation. Explore the mechanics, assumptions, and sensitivities that drive intrinsic value calculations."
+date: "2026-05-20"
+category: "Financial Modeling"
+tags: ["DCF", "Valuation", "Equity Research", "Intrinsic Value"]
+---
+
+# Intrinsic Value & the Art of DCF Modeling
+
+The Discounted Cash Flow model remains the gold standard for fundamental analysts seeking to determine the intrinsic worth of an enterprise. Unlike relative valuation (multiples-based approaches), DCF forces the analyst to articulate explicit assumptions about a company's future — revenue growth trajectories, margin expansion, capital intensity, and the cost of capital.
+
+## The Core Framework
+
+At its essence, a DCF model answers one question: **What is the present value of all future free cash flows a business will generate?**
+
+The formula decomposes into two stages:
+
+1. **Explicit Forecast Period** — Typically 5–10 years of projected Free Cash Flow (FCF), discounted at the Weighted Average Cost of Capital (WACC).
+2. **Terminal Value** — The perpetuity value of cash flows beyond the explicit period, calculated using the Gordon Growth Model.
+
+> "Price is what you pay. Value is what you get." — Warren Buffett
+
+## Key Sensitivities
+
+Three variables disproportionately drive DCF outputs:
+
+- **Free Cash Flow (Year 1):** The base from which all projections compound. A 10% error here cascades through every subsequent year.
+- **Growth Rate:** The assumed rate of FCF expansion. Aggressive growth assumptions are the most common source of valuation inflation.
+- **Discount Rate (WACC):** The opportunity cost of capital. A higher WACC compresses present values dramatically, particularly for long-duration assets.
+
+## Interactive Model
+
+Adjust the sliders below to explore how changes in each variable affect the calculated intrinsic value. Notice how sensitive the output is to small changes in the discount rate — this is the **duration risk** embedded in growth equities.
+
+<DiscountedCashFlowSlider />
+
+## Practical Considerations
+
+When building DCF models in practice, analysts must also consider:
+
+- **Scenario Analysis:** Running bull, base, and bear cases to bracket a valuation range rather than relying on a single point estimate.
+- **Margin of Safety:** Benjamin Graham's principle — purchase at a meaningful discount to intrinsic value to buffer against estimation errors.
+- **Reverse DCF:** Instead of forecasting forward, work backward from the current market price to determine what growth rate the market is implying.
+
+## Conclusion
+
+The DCF is not a crystal ball — it is a structured way to think about value. The model's true power lies not in the output number, but in the discipline it imposes on the analyst to justify every assumption with evidence.
+
+The interactive tool above demonstrates why small changes in assumptions produce large swings in valuation — and why intellectual honesty about uncertainty separates great investors from merely good ones.
